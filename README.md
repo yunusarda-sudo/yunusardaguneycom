@@ -40,7 +40,7 @@ npm run dev
 ## Güvenlik ve Performans
 
 - **Next.js 16**: Modern App Router ve optimize edilmiş statik/SSR çıktıları.
-- **Güvenlik Başlıkları (Security Headers)**: `next.config.ts` üzerinden HSTS (`includeSubDomains; preload`), `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin` ve kısıtlayıcı `Permissions-Policy` başlıkları zorunlu kılınmıştır.
+- **Güvenlik Başlıkları (Security Headers)**: `next.config.ts` üzerinden `Content-Security-Policy`, HSTS (`max-age=31536000; includeSubDomains`), `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin` ve kısıtlayıcı `Permissions-Policy` başlıkları ayarlanır. `poweredByHeader: false` ayarı `X-Powered-By` başlığını devre dışı bırakır.
 - **Bağımlılık Hijyeni**: 0 güvenlik açığı (zero-vulnerability) standardı ile düzenli npm audit denetimleri.
 
 ## Deploy
