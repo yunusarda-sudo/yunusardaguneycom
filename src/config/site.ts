@@ -1,8 +1,8 @@
 export const siteConfig = {
   name: "Yunus Arda Güney",
-  role: "Software & AI Automation Engineer",
+  role: "Builder & Founder",
   tagline:
-    "I build web products and AI-powered automations, taking ideas from thoughtful interfaces to the systems behind them.",
+    "Builder & founder working on AI agents, developer tools, and SaaS products. Leading AI Tinkerers İzmir; studying Electrical & Electronics Engineering.",
   url: "https://yunusardaguney.com",
   email: "yunusarda.dev@gmail.com",
   assets: {
@@ -70,7 +70,7 @@ export const projectCopy = {
 
 export const portfolioDesign = {
   hero: {
-    overline: "Engineering Student · Founder · İzmir",
+    overline: "Builder · Founder · İzmir",
     location: "Istanbul, Türkiye ↗",
     intro: "I enjoy understanding how things work, finding problems worth solving, and building solutions that make a difference.",
     secondary: "My interests span engineering, AI, and entrepreneurship, but what drives me most is turning real problems into useful products.",
@@ -81,7 +81,7 @@ export const portfolioDesign = {
   about: {
     title: "Beyond the code.",
     label: "About",
-    intro: "I'm a 21-year-old Electrical and Electronics Engineering student at İzmir Kâtip Çelebi University, interested in AI, entrepreneurship, and solving real-world problems.",
+    intro: "I build AI agents, developer tools, and SaaS products, and lead AI Tinkerers İzmir while studying Electrical & Electronics Engineering at İzmir Kâtip Çelebi University.",
     description: "I enjoy building things, but I'm equally interested in understanding the problems behind them. Through engineering projects, startup experiments, and open-source contributions, I'm learning how to turn ideas into products that people actually need.",
     outside: "Outside of my projects, I enjoy connecting with other builders, exploring new technologies, playing the bağlama (a traditional Turkish string instrument), and strength training.",
   },
